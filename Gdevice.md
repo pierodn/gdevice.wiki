@@ -1,6 +1,6 @@
 ### Introduction
 
-Ikigai is a Japanese idea that is supposed to help you achieving happiness by finding something that:
+Ikigai is a Japanese idea that is supposed to help you achieving happiness by finding some activity that:
 - you love doing.
 - you are good at.
 - is needed in the world.
