@@ -1,3 +1,5 @@
+# Introduction
+
 Ikigai is a Japanese concept aimed to help you find happiness in your life by doing something that:
 - you love doing.
 - you are good at.
