@@ -7,7 +7,7 @@ At the moment the procedural engine is capable of generating terrain heightmaps 
 [It looks like this](https://www.youtube.com/watch?v=H3lX40Nnc6Y)
 
 
-Features:
+### Features
 - Java style C++ (theorized in [here](https://strlen.com/java-style-classes-in-c/)).
 - GLSL types for C++.
 - Compact (solution builds in 3 seconds).
