@@ -16,8 +16,8 @@ Features:
 - Rendering shaders with automatic texture and normal mapping.
 
 Todo:
--
--
+- abc
+- def
 
 Dependencies
 - C++03
