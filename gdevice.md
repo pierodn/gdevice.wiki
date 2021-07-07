@@ -18,5 +18,8 @@ Gdevice is an OpenGL parallel computing engine written in C++.
 - C++03
 - OpenGL 4.3
 
+### Third-party libraries
+- none
+
 ### Demo
 - [Improved tone mapping](https://www.youtube.com/watch?v=H3lX40Nnc6Y)
