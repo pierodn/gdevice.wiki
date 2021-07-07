@@ -11,9 +11,9 @@ Features:
 - Java style C++ (theorized in [here](https://strlen.com/java-style-classes-in-c/)).
 - GLSL types for C++.
 - Compact (solution builds in 3 seconds).
-- Tiled Geometry Clipmaps LOD for heightmaps.
 - Terrain generation compute shader.
-- Renderer
+- Tiled LOD for heightmaps.
+- Rendering shaders with automatic texture and normal mapping.
 
 Todo:
 -
