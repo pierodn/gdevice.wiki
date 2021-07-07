@@ -2,8 +2,6 @@
 
 Gdevice is an OpenGL parallel computing engine written in C++.
 
-[It looks like this](https://www.youtube.com/watch?v=H3lX40Nnc6Y)
-
 ### Features
 - Java style C++ (theorized in [here](https://strlen.com/java-style-classes-in-c/)).
 - GLSL types for C++.
@@ -19,3 +17,6 @@ Gdevice is an OpenGL parallel computing engine written in C++.
 ### Dependencies
 - C++03
 - OpenGL 4.3
+
+### Demo
+- [Improved tone mapping](https://www.youtube.com/watch?v=H3lX40Nnc6Y)
