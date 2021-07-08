@@ -1,11 +1,12 @@
 ### Introduction
 
-Gdevice is an OpenGL parallel computing engine written in C++.
+Gdevice is an parallel computing engine written in C++ and based on OpenGL.
 
 ### Features
 - Java style C++ (theorized in [here](https://strlen.com/java-style-classes-in-c/)).
 - GLSL types for C++.
-- Compact (solution builds in 3 seconds).
+- Lightweight (builds in 3").
+- Scenegraph logic.
 - Terrain generation compute shader.
 - Tiled LOD for heightmaps.
 - Rendering shaders with automatic texture and normal mapping.
