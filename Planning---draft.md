@@ -1,8 +1,21 @@
 
+products
+product roadmap = a high-level visual summary that maps out the vision and direction of your product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
+  Goals: 
+    1. describe the product strategy and vision
+    2. guide document on how you will execute on that strategy and vision
+    3. get alignment from your stakeholders
+
+document to communicate the vision of your product and your product portfolio (https://youtu.be/KPwRprJNt8E?t=112)
+  + themes
+    + epics
+      + stories
+        + features 
 
 projects
-roadmap
-milestones = specific points in a project.
+project = the process with a beginning and an end that produces a product. It's an execution plan.
+milestones = specific points in time in your project.
+
 
 backlog 
 initiatives = collection of epics towards a common goal (milestone?).
