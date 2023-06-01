@@ -1,4 +1,4 @@
-This draft constitutes an attempt to define in the context of the project "gdevice" the terms product, project, roadmap, milestone, initiative, theme, initiative, epic, story, feature, backlog and board.
+In this document the terms _product_, _project_, _roadmap_, _milestone_, _initiative_, _theme_, _initiative_, _epic_, _story_, _feature_, _backlog_ and _board_, are defined in the context of the project gdevice.
 
 Products
 - gdevice
