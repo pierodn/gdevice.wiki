@@ -1,6 +1,14 @@
-Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one integrated solution.
+Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one harmonic solution.
 
-Stackholders
+Here are some examples of such kind of applications
+- interactive fractal viewer
+- simulations with content procedurally generated in real-time
+- interactive AI applicactions with real-time learning
+
+Stakeholders
+
+
+Integrating different libraries and engines to make an application with such features alltogether (say, videogames with real-time procedural generated content, AI learning in real-time, etc.) is not easy. 
 
 
 Whoever is into real-time procedural content generation applied to virtual reality or simulations or games, whoever is developing a faster AI learning or is developing an AI that learns in real-time while interacting with reality, whoever is developing the next-gen quantum computing platform, whoever is working on some application scenario where some blockchain operation is integrated with some real-time/interactive process, and generally whoever is into high-performance computing combined to processing, rendering, real-time and interactivity, may be interested in contributing in this project, even just to help to improve the readiness of the current open source solutions niche for future technologies. 
