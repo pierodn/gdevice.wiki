@@ -1,4 +1,4 @@
-Gdevice is a project that aims at providing a framework to develop applications that combine high-performance computing, processing, rendering, real-time and interactivity in one integrated solution.
+Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one integrated solution.
 
 Stackholders
 
