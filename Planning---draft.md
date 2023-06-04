@@ -1,21 +1,39 @@
-In this document the terms _product_, _project_, _roadmap_, _milestone_, _initiative_, _theme_, _initiative_, _epic_, _story_, _feature_, _backlog_ and _board_, are defined in the context of the project gdevice.
+Purpose of this draft is the definition of the terms product, project, roadmap, milestone, initiative, theme, initiative, epic, story, feature, backlog and board, in the context of the project "gdevice".
 
 Products
 - gdevice
 
 Product roadmap
-It's a high-level visual summary that maps out the vision and direction of your product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
-Goals: 
-- describe the product strategy and vision
-- guide document on how you will execute on that strategy and vision
-- get alignment from your stakeholders
+It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
-document to communicate the vision of your product and your product portfolio (https://youtu.be/KPwRprJNt8E?t=112)
+Goals: 
+- Describes the product strategy and vision.
+- Guide on how you will execute on that strategy and vision.
+- Get alignment from your stakeholders
+
+Document to communicate the vision of your product and your product portfolio (https://youtu.be/KPwRprJNt8E?t=112)
 roadmap
 - themes
   - epics
     - stories
       - features 
+
+Feature
+- 
+
+Story/task (or user story)
+- The smallest chunk of work that can be executed and that represents a feature or an independent part of it.
+- Examples: wireframe, control keys, global illumination, volumetric rendering, light scattering, Linux window system, etc.
+
+Epic
+- Collection of user stories that come together to create a broader piece.
+- Examples: window system, GLSL type library, procedural generation, rendering, first MVP, specific milestones, etc.
+
+Theme/initiative => a broad strategic goal 
+- Examples: C++20 compliancy, cross-platform, tests, etc.
+
+
+
 
 projects
 project = the process with a beginning and an end that produces a product. It's an execution plan.
