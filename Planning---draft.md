@@ -1,3 +1,21 @@
+(Mapping scrum to github)
+
+board (classic)
+- note = module/sub-project (themes/initiative)
+- issue = feature (epic)
+- task = task (story)
+
+Initiatives | Issues | In progress | Done
+
+Labels = FIX, 
+
+modules?
+milestones?
+
+
+
+
+
 Purpose of this draft is the definition of the terms product, project, roadmap, milestone, initiative, theme, initiative, epic, story, feature, backlog and board, in the context of the project "gdevice".
 
 Products
