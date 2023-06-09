@@ -1,12 +1,12 @@
-### What it is
+### What gdevice is
 
 Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one harmonic solution.
 
 If you are building an application that operates in a complex scenario, like an interactive fractal viewer, a simulation with content procedurally generated in real-time and with rendering, an AI engine that learns in real-time and interactively, a blockchain operation that integrates with some real-time/interactive process, you may be interested in contributing to this project.
 
-As much of this is constituted by complete rewrite or reinvention of a wide range of complex solutions, you may be interested in this project also as unique opportunity to explore such solutions. And tutorials are planned.
+As much of this is constituted by complete rewrite or reinvention of solutions to a wide range of complex problems, you may be interested in this project also as unique opportunity to explore such solutions. And tutorials are planned.
 
-You may be interested in contributing to this project even just to help improving the readiness of that open source substrate that will nourish the technologies of the future.
+You may be interested in contributing to this project even just to help improving the readiness of that open source substrate that will nourish the technology of the future, whatever is going to be.
 
 ### Past, present and future 
 
@@ -17,12 +17,12 @@ However, much needs to be done. And the projhect has reached a point where patro
 
 
 -
--
+///
 Product and roadmap
 It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
 Goals: 
-- Describes the product strategy and vision.
+[x] Describes the product strategy and vision.
 - Guide on how you will execute on that strategy and vision.
 - Get alignment from your stakeholders
 
@@ -32,7 +32,7 @@ milestones = specific points in time in your project.
 
 
 ---
-# Execution
+# Execution plan
 
 ### Board
 - Feature: sub-project, module, initiative or feature that is represented by a _note_ with sections and todo lists.
