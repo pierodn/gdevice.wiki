@@ -1,5 +1,5 @@
 
-## Board
+### Board
 - Features (Sub-project/module/initiative/theme): notes
 - Issues: github issue that contributes to complete a feature and is composed by tasks.
 - In progress: issues that are in progress.
@@ -9,12 +9,12 @@
 
 ### Features
 
-## Labels and milestones (decorative to issues)
-### Labels
-- FIX
-- werw
-### Milestones
-- werw
+### Labels and milestones (decorative to issues)
+- Labels
+  - FIX
+  - werw
+- Milestones
+  - werw
 
 
 
