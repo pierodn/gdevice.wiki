@@ -1,20 +1,37 @@
 
 ### Board
-- Features (sub-project/module/initiative/feature): notes.
-- Issues: issues that contribute to complete a feature (and is composed by tasks).
+- Features: sub-project, module, initiative, feature in form of _note_ with sections and todo lists.
+- Issues: smallest chunk of work that that contributes to complete a _feature_, is represented by a _issue_ and is composed by _tasks_.
 - In progress: issues that are in progress.
-- Done: issues that are done and addictioned with retrospectives.
+- Done: issues that are completed.
 
-### Modules and Sub-projects
+### Sub-projects, modules, initiatives, features
+- sub-projects: stemming projects that use the same framework (gdevice).
+  - terrain editor
+  - walking simulator
+- module or library: part of the framework that can be extracted and used in other projects
+  - GLSL types
+  - rendering
+  - procedural generator
+- initiatives
+  - cross-platform framework
+  - cross-compiler project
+- features
+  - control keys
+  - wireframe
+  - global illumination
+  - volumetric rendering
+  - light scattering 
+  - Linux window system
 
-### Features
+
+- procedural generation
+- rendering
+- 
 
 ### Labels and milestones (decorative to issues)
-- Labels
-  - FIX
-  - werw
-- Milestones
-  - werw
+- Labels: relate the issue to features or regressions.
+- Milestones:
 
 
 
