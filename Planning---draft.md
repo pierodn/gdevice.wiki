@@ -10,12 +10,16 @@ You may be interested in contributing to this project even just to help improvin
 
 ### Past, present and future 
 
-If that sounds like a big promise, I want you to know that that is what Gdevice somewhat already is. And here follows a list of what have been done:
-...
+If that sounds like a big promise, I want you to know that that is what Gdevice already is. And here follows a list of what has been done already:
+-
+-
+-
+
 However, much needs to be done. And the projhect has reached a point where patrons, developers and contributors are needed to step up. The source code is now open so that it can be inspected, used, improved, get feedback, catch others’ interest, become a community-driven project and be visible aside the other open source solutions under license. True mastery of any skill takes a lifetime
 
 
-...
+-
+-
 Product and roadmap
 It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
@@ -30,6 +34,7 @@ milestones = specific points in time in your project.
 
 
 ---
+# Execution
 
 ### Board
 - Feature: sub-project, module, initiative or feature that is represented by a _note_ with sections and todo lists.
