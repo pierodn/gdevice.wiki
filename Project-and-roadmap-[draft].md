@@ -1,3 +1,10 @@
+This is a high-level summary that maps out the vision and direction of the product offering over time.
+It communicates:
+- WHAT I am building and WHY (product strategy and vision).
+- HOW I will execute (the execution plan).
+- WHO is interested (the stakeholders).
+- WHEN (the milestones, the specific points in time of this project, aka roadmap).
+
 ### What gdevice is
 
 Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one harmonic solution.
@@ -15,19 +22,6 @@ If that sounds like a big promise, I want you to know that that is what Gdevice 
 
 However, much needs to be done. And the projhect has reached a point where patrons, developers and contributors are needed to step up. The source code is now open so that it can be inspected, used, improved, get feedback, catch others’ interest, become a community-driven project and be visible aside the other open source solutions under license. True mastery of any skill takes a lifetime
 
-
--
-///
-Product and roadmap
-It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
-
-Goals: 
-- [DONE] Describes the product strategy and vision.
-- [TODO] Guide on how you will execute on that strategy and vision.
-- [TODO] Get alignment from your stakeholders
-
-project = the process with a beginning and an end that produces a product. It's an execution plan.
-milestones = specific points in time in your project.
 
 
 
