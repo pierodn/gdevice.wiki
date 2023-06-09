@@ -22,9 +22,9 @@ Product and roadmap
 It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
 Goals: 
-[x] Describes the product strategy and vision.
-- Guide on how you will execute on that strategy and vision.
-- Get alignment from your stakeholders
+- [DONE] Describes the product strategy and vision.
+- [TODO] Guide on how you will execute on that strategy and vision.
+- [TODO] Get alignment from your stakeholders
 
 project = the process with a beginning and an end that produces a product. It's an execution plan.
 milestones = specific points in time in your project.
