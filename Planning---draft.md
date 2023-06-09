@@ -1,3 +1,9 @@
+Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one harmonic solution.
+
+As much of it is a complete rewrite, it is also a unique occasion to explore the solutions to problems that applications running in complex scenarios solve, like: interactive fractal viewer, simulations with content procedurally generated in real-time, AI applicactions with interactive and real-time learning.
+
+
+
 Product and roadmap
 It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
@@ -8,6 +14,10 @@ Goals:
 
 project = the process with a beginning and an end that produces a product. It's an execution plan.
 milestones = specific points in time in your project.
+--
+
+
+
 
 ---
 
@@ -19,7 +29,7 @@ milestones = specific points in time in your project.
 
 ### Sub-projects, modules, initiatives, features
 
-- Sub-project: stemming project that use the same framework (gdevice).
+- Sub-project: stemming project that uses the same framework (gdevice).
   - terrain editor
   - walking simulator
 
