@@ -9,37 +9,33 @@ Goals:
 project = the process with a beginning and an end that produces a product. It's an execution plan.
 milestones = specific points in time in your project.
 
-
+---
 
 ### Board
-- Features: sub-project, module, initiative or feature that is represented by a _note_ with sections and todo lists.
-- Issues: smallest chunk of work that contributes to complete a _feature_, is represented by an _issue_ and is composed by _tasks_.
+- Feature: sub-project, module, initiative or feature that is represented by a _note_ with sections and todo lists.
+- Issue: smallest chunk of work that contributes to complete a _feature_, is represented by an _issue_ and is composed by _tasks_.
 - In progress: issues that are in progress.
 - Done: issues that are completed.
 
 ### Sub-projects, modules, initiatives, features
 
-- Sub-projects
-  Stemming projects that use the same framework (gdevice).
+- Sub-project: stemming project that use the same framework (gdevice).
   - terrain editor
   - walking simulator
 
-- Module (or library)
-  Part of the framework that can be extracted and used in other projects.
+- Module (or library): part of the framework that can be extracted and used in other projects.
   - GLSL types
   - rendering
   - procedural generator
 
-- Initiatives
-  Non necessary features but goot to have.
+- Initiative: strictly speaking is a non necessary feature but strategically good to have.
   - cross-platform code
   - cross-compiler project
   - cross-ide project
   - C++20 compliancy
   - tests
 
-- Features
-  Features that can stand alone or be part of sub-projects, modules or initiatives.
+- Feature: feature that can stand alone or be part of a sub-project, module or initiative.
   - control keys
   - wireframe
   - global illumination
@@ -49,12 +45,8 @@ milestones = specific points in time in your project.
   - Linux window system
   - github action
 
-
 ### Labels and milestones
-Labels and milestones are decorative to issues.
-- Labels
-  Connect the issue to features or regressions.
-- Milestones
-  Connect the issue to a milestone.
+- Label: connects the issue to features or regressions.
+- Milestone: connects the issue to a milestone.
 
 
