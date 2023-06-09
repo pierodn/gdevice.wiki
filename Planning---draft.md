@@ -1,16 +1,20 @@
-(Mapping scrum to github)
+# Board (classic)
+- Features (Sub-project/module/initiative/theme): notes
+- Issues: github issue that contributes to complete a feature and is composed by tasks.
+- In progress: issues that are in progress.
+- Done: issues that are done and addictioned with retrospectives.
 
-board (classic)
-- note = module/sub-project (themes/initiative)
-- issue = feature (epic)
-- task = task (story)
+# Modules and Sub-projects
 
-Initiatives | Issues | In progress | Done
+# Features
 
-Labels = FIX, 
+# Labels and milestones (decorative to issues)
+## Labels
+- FIX
+- werw
+# Milestones
+- werw
 
-modules?
-milestones?
 
 
 
