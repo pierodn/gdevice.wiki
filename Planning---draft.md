@@ -1,7 +1,7 @@
 
 ### Board
-- Features (Sub-project/module/initiative/theme): notes
-- Issues: github issue that contributes to complete a feature and is composed by tasks.
+- Features (sub-project/module/initiative/feature): notes.
+- Issues: issues that contribute to complete a feature (and is composed by tasks).
 - In progress: issues that are in progress.
 - Done: issues that are done and addictioned with retrospectives.
 
