@@ -1,9 +1,21 @@
+### What it is
+
 Gdevice is a project that aims at providing a framework for developing applications that combine high-performance computing, processing, rendering, real-time and interactivity in one harmonic solution.
 
-As much of it is a complete rewrite, it is also a unique occasion to explore the solutions to problems that applications running in complex scenarios solve, like: interactive fractal viewer, simulations with content procedurally generated in real-time, AI applicactions with interactive and real-time learning.
+If you are building an application that operates in a complex scenario, like an interactive fractal viewer, a simulation with content procedurally generated in real-time and rendering, an AI engine that learns interactively and in real-time, blockchain operation integrated with some real-time/interactive process, you may be interested in contributing to this project.
+
+As much of this is constituted by complete rewrites or reinvention of a wide range of complex problems, you may be interested in this project also as unique opportunity to explore such problems. And tutorials are planned.
+
+You may be interested in contributing to this project even just to help improving the readiness of that open source substrate that will nourish the technologies of the future.
+
+### Past, present and future 
+
+If that sounds like a big promise, I want you to know that that is what Gdevice somewhat already is. And here follows a list of what have been done:
+...
+However, much needs to be done. And the projhect has reached a point where patrons, developers and contributors are needed to step up. The source code is now open so that it can be inspected, used, improved, get feedback, catch others’ interest, become a community-driven project and be visible aside the other open source solutions under license. True mastery of any skill takes a lifetime
 
 
-
+...
 Product and roadmap
 It's a high-level visual summary that maps out the vision and direction of the product offering over time. It communicates WHAT you are building and WHY (https://youtu.be/KPwRprJNt8E?t=38). 
 
@@ -14,8 +26,6 @@ Goals:
 
 project = the process with a beginning and an end that produces a product. It's an execution plan.
 milestones = specific points in time in your project.
---
-
 
 
 
