@@ -1,18 +1,18 @@
-# Board (classic)
+## Board (classic)
 - Features (Sub-project/module/initiative/theme): notes
 - Issues: github issue that contributes to complete a feature and is composed by tasks.
 - In progress: issues that are in progress.
 - Done: issues that are done and addictioned with retrospectives.
 
-# Modules and Sub-projects
+### Modules and Sub-projects
 
-# Features
+### Features
 
-# Labels and milestones (decorative to issues)
-## Labels
+## Labels and milestones (decorative to issues)
+### Labels
 - FIX
 - werw
-# Milestones
+### Milestones
 - werw
 
 
