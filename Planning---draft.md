@@ -11,9 +11,7 @@ You may be interested in contributing to this project even just to help improvin
 ### Past, present and future 
 
 If that sounds like a big promise, I want you to know that that is what Gdevice already is. And here follows a list of what has been done already:
--
--
--
+...
 
 However, much needs to be done. And the projhect has reached a point where patrons, developers and contributors are needed to step up. The source code is now open so that it can be inspected, used, improved, get feedback, catch others’ interest, become a community-driven project and be visible aside the other open source solutions under license. True mastery of any skill takes a lifetime
 
